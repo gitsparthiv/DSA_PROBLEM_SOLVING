@@ -80,3 +80,12 @@ When the user gets an accepted solution:
 ### 5. Proactive On-the-Go Note Curation:
 - Whenever the user asks an important conceptual, C++, systems, or algorithmic question mid-session—and the answer uncovers a high-yield insight, compiler trap, or mental model—**proactively curate and update the relevant file inside `DSA_NOTES/` on the go** without waiting until problem completion or for the user to ask.
 - Keep notes crisp, structured, and continuously improving as topics evolve.
+
+
+---
+
+## Start-of-Session Active Recall Rule
+At the start of every new session/day, **before** jumping into the new problem:
+1. Prompt the user to recall the **previous day's problem** from memory (approach, key insight, invariant/bug they fixed) without looking at the code.
+2. Answer their questions and fill gaps to rebuild the mental model together.
+3. Only after that quick recall, let them look at the code (if needed) and move on to today's problem.

@@ -1,4 +1,4 @@
-﻿# DSA Problem Solving & Progress Tracker
+# DSA Problem Solving & Progress Tracker
 
 Progress tracker for Data Structures & Algorithms and LeetCode problem solving.
 
@@ -17,3 +17,4 @@ Progress tracker for Data Structures & Algorithms and LeetCode problem solving.
 | 167 | Two Sum II - Input Array Is Sorted | Two-Pointers | Medium | ✅ | [167-two-sum-ii-input-array-is-sorted](Two-Pointers/167-two-sum-ii-input-array-is-sorted/) |
 | 42 | Trapping Rain Water | Two-Pointers | Hard | ✅ | [042-trapping-rain-water](Two-Pointers/042-trapping-rain-water/) |
 | 121 | Best Time to Buy and Sell Stock | Sliding Window | Easy | ✅ | [121-best-time-to-buy-and-sell-stock](Sliding-Window/121-best-time-to-buy-and-sell-stock/) |
+| 3 | Longest Substring Without Repeating Characters | Sliding Window | Medium | ✅ | [003-longest-substring-without-repeating-characters](Sliding-Window/003-longest-substring-without-repeating-characters/) |
