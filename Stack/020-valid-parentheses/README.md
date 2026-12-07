@@ -45,20 +45,45 @@ An input string is valid if:
 ---
 
 ## My Approach
-*(To be filled after solving)*
+Use a `stack<char>` to track unresolved opening brackets:
+- Push `'('`, `'{'`, `'['` onto `st`.
+- On a closing bracket, first check `if (st.empty()) return false;`.
+- If `st.top()` matches the closing bracket, `st.pop()`; otherwise `return false;`.
+- Return `st.empty()` at the end.
 
 ## Key Insight
-*(To be filled after solving)*
+Always guard `st.top()` with `if (st.empty()) return false;` so a stray closing bracket (e.g., `"]"`) never causes undefined behavior.
 
 ## Code
-*(To be filled after solving)*
+```cpp
+class Solution {
+public:
+    bool isValid(string s) {
+        stack<char> st;
+        for (char c : s) {
+            if (c == '(' || c == '{' || c == '[') {
+                st.push(c);
+            } else if (st.empty()) {
+                return false;
+            } else if ((c == ')' && st.top() == '(') ||
+                       (c == '}' && st.top() == '{') ||
+                       (c == ']' && st.top() == '[')) {
+                st.pop();
+            } else {
+                return false;
+            }
+        }
+        return st.empty();
+    }
+};
+```
 
 ## Complexity
-- **Time Complexity:** 
-- **Space Complexity:** 
+- **Time Complexity:** $\mathcal{O}(N)$ — single pass through `s`.
+- **Space Complexity:** $\mathcal{O}(N)$ — worst case all opening brackets.
 
 ## Mistakes I Made
-*(To be filled after solving)*
+- Initially called `st.top()` before checking `st.empty()`.
 
 ## What I Learned
-*(To be filled after solving)*
+- Stack's LIFO order naturally matches nested brackets, and `st.empty()` must always precede `st.top()`.
