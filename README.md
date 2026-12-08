@@ -19,3 +19,4 @@ Progress tracker for Data Structures & Algorithms and LeetCode problem solving.
 | 121 | Best Time to Buy and Sell Stock | Sliding Window | Easy | ✅ | [121-best-time-to-buy-and-sell-stock](Sliding-Window/121-best-time-to-buy-and-sell-stock/) |
 | 3 | Longest Substring Without Repeating Characters | Sliding Window | Medium | ✅ | [003-longest-substring-without-repeating-characters](Sliding-Window/003-longest-substring-without-repeating-characters/) |
 | 20 | Valid Parentheses | Stack | Easy | ✅ | [020-valid-parentheses](Stack/020-valid-parentheses/) |
+| 155 | Min Stack | Stack | Medium | ✅ | [155-min-stack](Stack/155-min-stack/) |
